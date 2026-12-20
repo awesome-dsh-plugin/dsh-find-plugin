@@ -66,7 +66,7 @@ GitHub **搜索**接口在未认证时只有 **10 次/分钟/公网 IP** 的额�
 DSH 的插件 API 是预发布版本号，而 node-semver 规定：只有当 range 里存在与版本号
 **major.minor.patch 相同**的 prerelease 比较器时，预发布版本才算满足该 range。因此
 把 peer range 钉在某一条宿主线上，下一条线一发布就会悄悄失效。本插件声明的
-`@deepseek-ai/dsh-tools` range 覆盖到 `0.1.7` 为止的每一条已发布宿主线，CI 里的
+`@deepseek-ai/dsh-tools` range 覆盖 0.1.x、0.2.x 以及 0.3.0-rc.3 起的宿主线，CI 里的
 `npm run check:peers` 会从 registry 解析当前 `latest` / `next` 两条线，一旦覆盖不到
 就直接失败。
 

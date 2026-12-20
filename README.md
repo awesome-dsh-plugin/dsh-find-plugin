@@ -75,7 +75,7 @@ DSH plugin APIs are prerelease-versioned, and node-semver only lets a
 prerelease satisfy a range that carries a prerelease on the *same*
 major.minor.patch — so a peer range pinned to one host line silently stops
 matching the next one. The declared `@deepseek-ai/dsh-tools` range therefore
-names every shipped line through `0.1.7`, and `npm run check:peers` (run in CI)
+names the 0.1.x, 0.2.x and 0.3.0-rc.3+ host lines, and `npm run check:peers` (run in CI)
 resolves the current `latest`/`next` host lines from the registry and fails the
 day a new one is not covered.
 
